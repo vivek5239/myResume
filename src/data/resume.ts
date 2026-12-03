@@ -2,7 +2,9 @@ import type { ResumeData } from '../types/resume'
 
 export const resumeData: ResumeData = {
   name: "Vivek Sattanatha K",
-  title: "Senior ServiceNow Solution Architect",
+  title: "Senior ServiceNow Solution Architect · CTA",
+  availability: "Open to Outside IR35 / Remote Contracts",
+  workAuthorization: "UK Permanent Resident (ILR)",
   tagline:
     "ServiceNow Certified Technical Architect (CTA) & 3× Community Rising Star with 14+ years architecting enterprise CMDB, CSDM, ITOM, SecOps, UI Builder workspaces, and GenAI-enabled automation.",
   avatarUrl: "/user-data/avatar.jpg",

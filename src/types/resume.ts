@@ -39,6 +39,8 @@ export interface ResumeData {
   name: string
   title: string
   tagline?: string
+  availability?: string
+  workAuthorization?: string
   avatarUrl: string
   contact: {
     email: string

@@ -71,3 +71,4 @@ If the v2 update causes issues, you can roll back to the stable v1 release using
   - **Experience:** Focus-area filter pills (`Architecture`, `ITOM & CMDB`, `Platform & Dev`), collapsible/expandable role cards, and highlight chips.
   - **Skills & Appreciations:** Live skill filter search, tiered Certification & Community Recognition grid, category-filtered Appreciations grid, and Radix Dialog lightbox with prev/next keyboard navigation.
   - **Config & Font Bundling:** Wired `appConfig.ui.defaultTheme` and `showAppreciations` in `src/App.tsx`, and moved `@fontsource` imports to `src/main.tsx` so production builds bundle font files cleanly.
+  - **Availability & Right to Work:** Added UK Permanent Resident (ILR) and Outside IR35 / Remote Contracts status pills to the top Hero header.

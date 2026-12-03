@@ -12,6 +12,7 @@ import {
   Sparkles,
   Layers,
   MapPin,
+  ShieldCheck,
   ArrowUpRight,
   ChevronRight,
 } from 'lucide-react'
@@ -111,12 +112,20 @@ export const Hero = () => {
             transition={{ duration: 0.45 }}
             className="lg:col-span-7 space-y-6"
           >
-            {/* Status & Location Pill */}
-            <div className="flex flex-wrap items-center gap-2.5">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 border border-primary/25 text-primary text-xs font-semibold">
-                <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-                ServiceNow Certified Technical Architect (CTA)
-              </span>
+            {/* Status, Work Authorization & Location Pills */}
+            <div className="flex flex-wrap items-center gap-2">
+              {resumeData.availability && (
+                <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 border border-primary/25 text-primary text-xs font-semibold">
+                  <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+                  {resumeData.availability}
+                </span>
+              )}
+              {resumeData.workAuthorization && (
+                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-600 dark:text-emerald-400 text-xs font-semibold">
+                  <ShieldCheck size={13} />
+                  {resumeData.workAuthorization}
+                </span>
+              )}
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-card/80 border border-border text-muted-foreground text-xs font-medium">
                 <MapPin size={13} className="text-primary" />
                 {resumeData.contact.location}
