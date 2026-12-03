@@ -57,3 +57,17 @@ If the v2 update causes issues, you can roll back to the stable v1 release using
     ```bash
     docker compose up -d
     ```
+
+## 03 December 2026
+
+### Modern UI Redesign & 2026 Resume Content Update
+- **Content Sync (`src/data/resume.ts`, `src/types/resume.ts`):**
+  - Updated profile to 14+ years ServiceNow experience, CTA, 3× Rising Star, Community Mega Sage, GenAI/Now LLM AIOps, UI Builder Workspaces, CSDM v5, and IoT/Docker homelab highlights from `Vivek Sattanatha K - ServiceNow Resume_2026_Updated.docx`.
+  - Added recent engagements: **TQIMA** (Jan 2026 – Present), **Inetum** (Sep 2025 – Jan 2026), **ServiceNow** (Jul 2025 – Sep 2025), and updated **Mercedes Benz Group AG** (Jun 2023 – Jul 2025).
+  - Replaced dead `logo.clearbit.com` URLs with vector gradient company monogram tiles (zero console/network errors).
+- **UI Modernization:**
+  - **Navbar:** Floating glassmorphic bar with IntersectionObserver active section highlight, header accent palette switcher, dark/light toggle, and quick Resume PDF button.
+  - **Hero:** Two-column Bento layout with architectural grid backdrop, interactive focus pillars, 2×2 flip stat cards, and credential badges.
+  - **Experience:** Focus-area filter pills (`Architecture`, `ITOM & CMDB`, `Platform & Dev`), collapsible/expandable role cards, and highlight chips.
+  - **Skills & Appreciations:** Live skill filter search, tiered Certification & Community Recognition grid, category-filtered Appreciations grid, and Radix Dialog lightbox with prev/next keyboard navigation.
+  - **Config & Font Bundling:** Wired `appConfig.ui.defaultTheme` and `showAppreciations` in `src/App.tsx`, and moved `@fontsource` imports to `src/main.tsx` so production builds bundle font files cleanly.
